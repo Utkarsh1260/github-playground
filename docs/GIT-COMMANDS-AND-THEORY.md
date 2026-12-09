@@ -2,7 +2,7 @@
 
 ## Table of Contents:-
 
-| Section | Content |
+| Section | Contents |
 |---|---|
 | 1 | File and Directory Commands |
 | 2 | Git History and File Changes |
